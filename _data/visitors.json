@@ -49,6 +49,13 @@
     "count": 3
   },
   {
+    "country": "South Korea",
+    "code": "KR",
+    "lat": 37,
+    "lng": 127.5,
+    "count": 3
+  },
+  {
     "country": "Vietnam",
     "code": "VN",
     "lat": 16,
@@ -88,13 +95,6 @@
     "code": "JP",
     "lat": 36,
     "lng": 138,
-    "count": 2
-  },
-  {
-    "country": "South Korea",
-    "code": "KR",
-    "lat": 37,
-    "lng": 127.5,
     "count": 2
   },
   {
