@@ -126,17 +126,17 @@
     "count": 1
   },
   {
+    "country": "Pakistan",
+    "code": "PK",
+    "lat": 30,
+    "lng": 70,
+    "count": 1
+  },
+  {
     "country": "Portugal",
     "code": "PT",
     "lat": 39.5,
     "lng": -8,
-    "count": 1
-  },
-  {
-    "country": "Saudi Arabia",
-    "code": "SA",
-    "lat": 24,
-    "lng": 45,
     "count": 1
   }
 ]
