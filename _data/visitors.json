@@ -35,6 +35,13 @@
     "count": 4
   },
   {
+    "country": "China",
+    "code": "CN",
+    "lat": 35,
+    "lng": 105,
+    "count": 4
+  },
+  {
     "country": "Finland",
     "code": "FI",
     "lat": 64,
@@ -53,13 +60,6 @@
     "code": "CH",
     "lat": 47,
     "lng": 8,
-    "count": 3
-  },
-  {
-    "country": "China",
-    "code": "CN",
-    "lat": 35,
-    "lng": 105,
     "count": 3
   },
   {
