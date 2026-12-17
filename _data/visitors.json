@@ -14,6 +14,13 @@
     "count": 40
   },
   {
+    "country": "United Kingdom",
+    "code": "GB",
+    "lat": 54,
+    "lng": -2,
+    "count": 6
+  },
+  {
     "country": "Singapore",
     "code": "SG",
     "lat": 1.35,
@@ -46,13 +53,6 @@
     "code": "FI",
     "lat": 64,
     "lng": 26,
-    "count": 4
-  },
-  {
-    "country": "United Kingdom",
-    "code": "GB",
-    "lat": 54,
-    "lng": -2,
     "count": 4
   },
   {
