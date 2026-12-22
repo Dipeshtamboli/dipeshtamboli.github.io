@@ -126,17 +126,17 @@
     "count": 1
   },
   {
+    "country": "Germany",
+    "code": "DE",
+    "lat": 51,
+    "lng": 10,
+    "count": 1
+  },
+  {
     "country": "Netherlands",
     "code": "NL",
     "lat": 52,
     "lng": 5.75,
-    "count": 1
-  },
-  {
-    "country": "Pakistan",
-    "code": "PK",
-    "lat": 30,
-    "lng": 70,
     "count": 1
   }
 ]
