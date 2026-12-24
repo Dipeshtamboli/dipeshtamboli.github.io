@@ -4,7 +4,7 @@
     "code": "US",
     "lat": 38,
     "lng": -97,
-    "count": 358
+    "count": 359
   },
   {
     "country": "India",
@@ -21,6 +21,13 @@
     "count": 6
   },
   {
+    "country": "Brazil",
+    "code": "BR",
+    "lat": -10,
+    "lng": -55,
+    "count": 5
+  },
+  {
     "country": "Singapore",
     "code": "SG",
     "lat": 1.35,
@@ -32,13 +39,6 @@
     "code": "BD",
     "lat": 24,
     "lng": 90,
-    "count": 4
-  },
-  {
-    "country": "Brazil",
-    "code": "BR",
-    "lat": -10,
-    "lng": -55,
     "count": 4
   },
   {
@@ -84,6 +84,13 @@
     "count": 3
   },
   {
+    "country": "Australia",
+    "code": "AU",
+    "lat": -25,
+    "lng": 133,
+    "count": 2
+  },
+  {
     "country": "France",
     "code": "FR",
     "lat": 46,
@@ -105,13 +112,6 @@
     "count": 1
   },
   {
-    "country": "Australia",
-    "code": "AU",
-    "lat": -25,
-    "lng": 133,
-    "count": 1
-  },
-  {
     "country": "Canada",
     "code": "CA",
     "lat": 56,
@@ -130,13 +130,6 @@
     "code": "DE",
     "lat": 51,
     "lng": 10,
-    "count": 1
-  },
-  {
-    "country": "Netherlands",
-    "code": "NL",
-    "lat": 52,
-    "lng": 5.75,
     "count": 1
   }
 ]
